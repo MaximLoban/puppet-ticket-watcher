@@ -1,7 +1,7 @@
 {
   "latest_date": "2027-01-27",
   "last_checked": "2026-12-16T03:11:42Z",
-  "consecutive_failures": 8,
+  "consecutive_failures": 9,
   "last_failure_reason": "fetch failed after retries",
-  "last_failure_at": "2026-12-18T02:44:44Z"
+  "last_failure_at": "2026-12-18T08:54:03Z"
 }
