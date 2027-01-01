@@ -1,5 +1,7 @@
 {
   "latest_date": "2027-01-27",
   "last_checked": "2027-01-01T04:07:16Z",
-  "consecutive_failures": 0
+  "consecutive_failures": 1,
+  "last_failure_reason": "no dates parsed from page",
+  "last_failure_at": "2027-01-01T12:48:54Z"
 }
